@@ -1,0 +1,10 @@
+# 物理向量資料庫文件
+data/
+
+# Python 編譯緩存垃圾
+__pycache__/
+*.pyc
+
+# 編輯器配置文件
+.idea/
+.vscode/
