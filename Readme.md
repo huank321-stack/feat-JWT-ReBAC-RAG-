@@ -76,13 +76,13 @@ conda create -n rerag-python python=3.11 -y
 conda activate rerag-python
 
 # 配置清華大學加速源
-conda config --add channels https://tsinghua.edu.cn
+conda config --add channels https://pypi.tuna.tsinghua.edu.cn/simple
 conda config --set show_channel_urls yes
 ```
 
 ### 2. 安裝核心依賴套件
 ```bash
-pip install fastapi uvicorn ollama chromadb pyjwt passlib[bcrypt] -i https://tsinghua.edu.cn
+pip install fastapi uvicorn ollama chromadb pyjwt passlib[bcrypt] -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
 ### 3. 啟動本地大模型容器 (Docker Desktop)
